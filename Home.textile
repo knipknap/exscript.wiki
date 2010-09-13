@@ -1,1 +1,54 @@
-Welcome to the Exscript wiki!
+h1. Exscript Scripting Language
+
+Exscript is a Python module and a template processor for automating network connections over protocols such as Telnet or SSH. We attempt to create the best possible set of tools for working with Telnet and SSH.
+
+h2. The Python Module
+
+bc.. def hello_exscript(conn):
+    conn.execute('ls -l')
+    eval_file(conn, 'mytemplate.txt', foo = 'bar')
+
+# Exscript can log into multiple hosts at the same time, no extra effort required.
+quickrun(['localhost', 'anotherhost'],
+         autologin(hello_exscript),
+         max_threads = 5)
+
+p. Exscript is an excellent and much more powerful Net::Telnet replacement, so we welcome all you Perl developers!
+
+h2. The Template Language
+
+The Exscript template language is in some ways comparable to Expect, but has unique features that make it a lot easier to use and understand for non-developers.
+
+bc.. show version {extract /^(cisco)/ as vendor}
+{fail "not a cisco router" if vendor is not "cisco"}
+
+show ip interface brief {extract /^(\S+)\s/ as interfaces}
+configure terminal
+{loop interfaces as interface}
+  interface $interface
+   description This is an automatically configured interface description!
+   cdp enable
+   no shut
+  exit
+{end}
+copy running-config startup-config
+
+p. To get going quickly, have a look at our "introduction":http://code.google.com/p/exscript/wiki/QuickIntroduction. For examples, click "here":http://code.google.com/p/exscript/wiki/Examples.
+
+For more documentation, please have a look at "this page":http://code.google.com/p/exscript/wiki/Documentation.
+
+h1. Requirements
+
+Exscript requires the following software:
+
+ * "spiff-signal":http://code.google.com/p/spiff-signal/
+ * Python 2.2 or greater
+ * Python-crypto
+ * Python-pexpect (optional, for SSH support)
+ * ssh (optional, for SSH support)
+
+Exscript has been tested on the following operating systems:
+
+ * Linux
+ * Solaris
+ * AIX
