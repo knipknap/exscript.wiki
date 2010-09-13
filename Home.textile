@@ -13,7 +13,9 @@ quickrun(['localhost', 'anotherhost'],
          autologin(hello_exscript),
          max_threads = 5)
 
-p. Exscript is an excellent and much more powerful Net::Telnet replacement, so we welcome all you Perl developers!
+p. For more information please have a look at the "API documentation":http://knipknap.github.com/exscript/api/. There is also a chapter in der "PDF handbook":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf.
+
+Exscript is an excellent and much more powerful Net::Telnet replacement, so we welcome all you Perl developers!
 
 h2. The Template Language
 
