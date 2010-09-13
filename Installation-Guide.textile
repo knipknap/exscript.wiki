@@ -9,18 +9,6 @@ Exscript requires the following software to be already installed on your system:
 # The python-pexpect module (optional, only for using SSH).
 # OpenSSH Client (optional, only for using SSH).
 
-h1. Installing SpiffSignal
-
-Download SpiffSignal from here:
-
-"http://code.google.com/p/spiff-signal/":http://code.google.com/p/spiff-signal/
-
-Unpack the file, and in the packages root directory, execute the following command:
-
-bc. sudo make install
-
-That should be it. If Python's setuptools is configured correctly, the installation should just work.
-
 h1. Downloading Exscript
 
 Download the latest package from here:
