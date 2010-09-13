@@ -33,7 +33,7 @@ configure terminal
 {end}
 copy running-config startup-config
 
-p. To get going quickly, have a look at our "introduction":a-short-overview-for-the-impatient. For examples, click "here":http://code.google.com/p/exscript/wiki/Examples.
+p. To get going quickly, have a look at [[A Short Overview For The Impatient]]. For examples, click "here":http://code.google.com/p/exscript/wiki/Examples.
 
 For more documentation, please have a look at "this page":http://code.google.com/p/exscript/wiki/Documentation.
 
