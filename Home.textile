@@ -9,9 +9,9 @@ bc.. def hello_exscript(conn):
     eval_file(conn, 'mytemplate.txt', foo = 'bar')
 
 # Exscript can log into multiple hosts at the same time, no extra effort required.
-quickrun(['localhost', 'anotherhost'],
-         autologin(hello_exscript),
-         max_threads = 5)
+quickstart(['localhost', 'anotherhost'],
+           hello_exscript,
+           max_threads = 5)
 
 p. For more information please have a look at the "API documentation":http://knipknap.github.com/exscript/api/. There is also a chapter in der "PDF handbook":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf.
 
