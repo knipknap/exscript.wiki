@@ -12,5 +12,5 @@ h3. Command Line Tool and Template Language
 
 h3. The Python API
 
-* "Examples":http://github.com/knipknap/exscript/tree/exscript2/demos/
+* "Examples":http://github.com/knipknap/exscript/tree/master/demos/
 * "API Documentation":http://knipknap.github.com/exscript/api/
