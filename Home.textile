@@ -38,19 +38,3 @@ copy running-config startup-config
 p. To get going quickly, have a look at [[A Short Overview For The Impatient]]. You may also look at our [[Examples]].
 
 For more documentation, please have a look at the [[Documentation]] page.
-
-h1. Requirements
-
-Exscript requires the following software:
-
- * "spiff-signal":http://code.google.com/p/spiff-signal/
- * Python 2.2 or greater
- * Python-crypto
- * Python-pexpect (optional, for SSH support)
- * ssh (optional, for SSH support)
-
-Exscript has been tested on the following operating systems:
-
- * Linux
- * Solaris
- * AIX
