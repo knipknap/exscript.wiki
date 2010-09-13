@@ -6,8 +6,8 @@ Exscript requires the following software to be already installed on your system:
 # Python 2.3.4 or later.
 # Python's Setuptools.
 # The python-crypto module.
-# The python-pexpect module (deprecated and optional, only for using SSH version 1).
-# OpenSSH Client (deprecated and optional, only for using SSH version 1).
+# (The python-pexpect module - deprecated and optional, only for using SSH version 1.)
+# (OpenSSH Client - deprecated and optional, only for using SSH version 1.)
 
 h1. Downloading Exscript
 
