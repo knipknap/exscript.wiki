@@ -1,10 +1,16 @@
-h1. Exscript Documentation
+h3. General Documentation
 
-# [[Installation Guide]]
-# [[A Short Overview For The Impatient]]
-# [[Template Examples]]
-# [[Command Line Tool Usage]]
-# [[Trouble Shooting]]
-# "Python API Examples":http://github.com/knipknap/exscript/tree/exscript2/demos/
-# "API documentation":http://knipknap.github.com/exscript/api/
-# "Handbook, PDF":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf
+* [[Installation Guide]]
+* "Handbook, PDF":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf
+
+h3. Command Line Tool and Template Language
+
+* [[A Short Overview For The Impatient]]
+* [[Command Line Tool Usage]]
+* [[Template Examples]]
+* [[Trouble Shooting]]
+
+h3. The Python API
+
+* "Examples":http://github.com/knipknap/exscript/tree/exscript2/demos/
+* "API Documentation":http://knipknap.github.com/exscript/api/
