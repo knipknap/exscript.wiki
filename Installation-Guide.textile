@@ -71,4 +71,4 @@ In the root of the Exscript package, you may now execute the following command t
 
 bc. make tests
 
-The tests should now be running. There shouldn't be any errors, so if something comes up please check your user and password settings. If it still does not work, just "let me know":knipknap@gmail.com and I will help.
+The tests should now be running. There shouldn't be any errors, so if something comes up please check your user and password settings. If it still does not work, just "let me know":mailto:knipknap@gmail.com and I will help.
