@@ -2,7 +2,7 @@ h1. Exscript Documentation
 
 # [[Installation Guide]]
 # [[A Short Overview For The Impatient]]
-# [[Examples]]
+# [[Template examples]]
 # [[Command Line Tool Usage]]
 # [[Trouble Shooting]]
 # "API documentation":http://knipknap.github.com/exscript/api/
