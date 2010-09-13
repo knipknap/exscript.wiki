@@ -19,7 +19,7 @@ Alternatively, you may also download the latest "development version":http://git
 
 bc. git clone git://github.com/knipknap/exscript
 cd exscript
-git submodule update
+git submodule update --init
 
 h1. Installing Exscript
 
