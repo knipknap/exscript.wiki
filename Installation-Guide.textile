@@ -15,7 +15,7 @@ Download the latest package from here:
 
 "http://github.com/knipknap/exscript/downloads":http://github.com/knipknap/exscript/downloads
 
-Alternatively, you may also download the latest "development version":http://github.com/knipknap/exscript/tarball/master or use the Git client to download the code using the following command:
+Alternatively, you may also download the latest "development version":http://github.com/knipknap/exscript/tarball/master or use the Git client to download the code using the following commands:
 
 bc. git clone git://github.com/knipknap/exscript
 cd exscript
@@ -23,7 +23,7 @@ git submodule update
 
 h1. Installing Exscript
 
-Unpack the file, and in the packages root directory, execute the following command:
+Unpack the file, and in the root directory of the package, execute the following command:
 
 bc. sudo make install
 
