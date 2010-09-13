@@ -18,6 +18,8 @@ Download the latest package from here:
 Alternatively, you may also download the latest "development version":http://github.com/knipknap/exscript/tarball/master or use the Git client to download the code using the following command:
 
 bc. git clone git://github.com/knipknap/exscript
+cd exscript
+git submodule update
 
 h1. Installing Exscript
 
