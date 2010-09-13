@@ -1,0 +1,74 @@
+h1. Installing the dependencies
+
+Exscript requires the following software to be already installed on your system:
+
+# Any Linux/Unix should work. Exscript is tested on Ubuntu, AIX, and Solaris.
+# Python 2.3.4 or later.
+# Python's Setuptools.
+# The python-crypto module.
+# The python-pexpect module (optional, only for using SSH).
+# OpenSSH Client (optional, only for using SSH).
+
+h1. Installing SpiffSignal
+
+Download SpiffSignal from here:
+
+"http://code.google.com/p/spiff-signal/":http://code.google.com/p/spiff-signal/
+
+Unpack the file, and in the packages root directory, execute the following command:
+
+bc. sudo make install
+
+That should be it. If Python's setuptools is configured correctly, the installation should just work.
+
+h1. Downloading Exscript
+
+Download the latest package from here:
+
+"http://github.com/knipknap/exscript/downloads":http://github.com/knipknap/exscript/downloads
+
+Alternatively, you may also download the latest "development version":http://github.com/knipknap/exscript/tarball/master or use the Git client to download the code using the following command:
+
+bc. git clone git://github.com/knipknap/exscript
+
+h1. Installing Exscript
+
+Unpack the file, and in the packages root directory, execute the following command:
+
+bc. sudo make install
+
+That should be it. If Python's setuptools is configured correctly, the installation should just work. You can test if all is fine by typing
+
+bc. exscript --help
+
+If this prints the Exscript help, your installation is complete.
+
+h1. Running the automated test suite
+
+Exscript comes with a large number of automated tests. However, running them requires some additional software to be installed on your system.
+
+h2. Prerequisites
+
+You will need...
+
+# ...a Telnet daemon running on your system.
+# ...an SSH daemon running on your system.
+# ...a user account for logging into your system. The account may be restricted; the only command that is executed by the tests is the 'ls' command.
+
+h2. Configuring the tests
+
+Exscript must then be configured with the user account that is used for testing. In the root of the downloaded package, do the following:
+
+bc. cd tests/Exscript/
+cp unit_test.cfg.tmpl unit_test.cfg
+vi unit_test.cfg    # Insert your hostname, username, and password.
+
+The content of unit_test.cfg.tmpl should be self explaining.
+
+h2. Starting the tests
+
+In the root of the Exscript package, you may now execute the following command to test your installation.
+
+bc. make tests
+
+The tests should now be running. There shouldn't be any errors, so if something comes up please check your user and password settings. If it still does not work, just "let me know":knipknap@gmail.com and I will help.
