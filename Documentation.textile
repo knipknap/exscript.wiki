@@ -2,8 +2,9 @@ h1. Exscript Documentation
 
 # [[Installation Guide]]
 # [[A Short Overview For The Impatient]]
-# [[Template examples]]
+# [[Template Examples]]
 # [[Command Line Tool Usage]]
 # [[Trouble Shooting]]
+# "Python API Examples":http://github.com/knipknap/exscript/tree/exscript2/demos/
 # "API documentation":http://knipknap.github.com/exscript/api/
 # "Handbook, PDF":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf
