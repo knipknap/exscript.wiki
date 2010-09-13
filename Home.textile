@@ -4,14 +4,12 @@ Exscript is a Python module and a template processor for automating network conn
 
 h2. The Python Module
 
-bc.. def hello_exscript(conn):
+bc.. def foobar(conn):
     conn.execute('ls -l')
     eval_file(conn, 'mytemplate.txt', foo = 'bar')
 
 # Exscript can log into multiple hosts at the same time, no extra effort required.
-quickstart(['localhost', 'anotherhost'],
-           hello_exscript,
-           max_threads = 5)
+quickstart(['localhost', 'anotherhost'], foobar, max_threads = 5)
 
 p. For more information please have a look at the "API documentation":http://knipknap.github.com/exscript/api/. There is also a chapter in der "PDF handbook":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf.
 
