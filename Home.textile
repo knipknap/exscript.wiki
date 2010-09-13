@@ -35,6 +35,6 @@ configure terminal
 {end}
 copy running-config startup-config
 
-p. To get going quickly, have a look at [[A Short Overview For The Impatient]]. You may also look at our [[Examples]].
+p. To get going quickly, have a look at [[A Short Overview For The Impatient]]. You may also look at our [[Template Examples]].
 
 For more documentation, please have a look at the [[Documentation]] page.
