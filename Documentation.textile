@@ -4,4 +4,4 @@ h1. Exscript Documentation
 # [[Examples]]
 # [[Command Line Tool Usage]]
 # [[Trouble Shooting]]
-# "Handbook (PDF)":http://exscript.googlecode.com/files/exscript.en.pdf
+# "Handbook, PDF":http://exscript.googlecode.com/files/exscript.en.pdf
