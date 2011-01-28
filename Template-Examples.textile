@@ -1,7 +1,7 @@
 h1. Copy An IOS To A Cisco Router
 
 bc. {
-  connection.auto_authorize()
+  connection.autoinit()
   connection.set_prompt(/(?:\]|#)/)
 }
 copy tftp $destination
