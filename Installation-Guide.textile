@@ -3,11 +3,10 @@ h1. Installing the dependencies
 Exscript requires the following software to be already installed on your system:
 
 # Any Linux/Unix should work. Exscript is tested on Ubuntu, AIX, and Solaris.
-# Python 2.3.4 or later.
-# Python's Setuptools.
-# The python-crypto (pycrypto) module 2.0.1 or later.
-# (The python-pexpect module 2.3 or later - deprecated and optional, only for using SSH version 1.)
-# (OpenSSH Client - deprecated and optional, only for using SSH version 1.)
+# Paramiko
+# Python 2.6 or later
+# Python's Setuptools
+# The python-crypto (pycrypto) module 2.0.1 or later
 
 h1. Downloading Exscript
 
@@ -18,8 +17,6 @@ Download the latest package from here:
 Alternatively, you may also download the latest "development version":http://github.com/knipknap/exscript/tarball/master or use the Git client to download the code using the following commands:
 
 bc. git clone git://github.com/knipknap/exscript
-cd exscript
-git submodule update --init
 
 h1. Installing Exscript
 
@@ -35,30 +32,8 @@ If this prints the Exscript help, your installation is complete.
 
 h1. Running the automated test suite
 
-Exscript comes with a large number of automated tests. However, running them requires some additional software to be installed on your system.
-
-h2. Prerequisites
-
-You will need...
-
-# ...the OpenSSH command line client available on your system.
-# ...a running SSH server somewhere.
-# ...a user account for logging into that system. The account may be restricted; the only command that is executed by the tests is the 'ls' command.
-
-h2. Configuring the tests
-
-Exscript must then be configured with the user account that is used by the test suite to log into the SSH host. In the root of the downloaded package, do the following:
-
-bc. cd tests/Exscript/
-cp unit_test.cfg.tmpl unit_test.cfg
-vi unit_test.cfg    # Insert your hostname, username, and password.
-
-The content of unit_test.cfg.tmpl should be self explaining.
-
-h2. Starting the tests
-
-In the root of the Exscript package, you may now execute the following command to test your installation.
+Exscript comes with a large number of automated tests. To run them, cd into the root of the Exscript package and execute the following command to test your installation.
 
 bc. make tests
 
-The tests should now be running. There shouldn't be any errors, so if something comes up please check your user and password settings. If it still does not work, just "let me know":mailto:knipknap@gmail.com and I will help.
+There shouldn't be any errors, so if something comes up "please file a bug":https://github.com/knipknap/exscript/issues. If it still does not work, just "let me know":mailto:knipknap@gmail.com and I will help.
