@@ -63,6 +63,25 @@ So far we only fired and forgot a command on a device, there was no true interac
 
 ```uname -a{extract /^(\S+)\s+(\S+)/ as os, hostname}```
 
+h2. The Exscript Template Language
+
+The Exscript template language is in some ways comparable to Expect, but has unique features that make it a lot easier to use and understand for non-developers.
+
+bc.. {fail "not a Cisco router" if connection.guess_os() is not "ios"}
+
+show ip interface brief {extract /^(\S+)\s/ as interfaces}
+configure terminal
+{loop interfaces as interface}
+  interface $interface
+   description This is an automatically configured interface description!
+   cdp enable
+   no shut
+  exit
+{end}
+copy running-config startup-config
+
+p. You may also look at our [[Template Examples]].
+
 h2. The missing section
 
 Please open an issue here on Github if you are missing something from this tutorial.
