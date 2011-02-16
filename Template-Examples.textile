@@ -39,7 +39,7 @@ commit and-quit
 
 _my_host_file:_
 
-bc. hostname interface description
+bc. address interface description
 host1 so-1/0/0 this_is_my_first_description
 host2 so-5/1/0 this_is_my_second_description
 host3 so-2/0/0 this_is_my_third_description
