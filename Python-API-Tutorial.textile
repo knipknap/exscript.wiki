@@ -31,7 +31,7 @@ bq. Awesome fact: Just replace @SSH2@ by @Telnet@ and it should still work with 
 
 As you can see, we prompt the user for a username and a password, and connect to @localhost@ using the entered login details. Once logged in, we execute @uname -a@, log out, and make sure to wait until the remote host has closed the connection.
 
-You can see one important difference here: we used @conn.execute@ to run @uname -a@, but we used @conn.send@ to execute the @exit@ command. The reason is that _@conn.execute@ waits until the server has acknowledged that the command has completed_, while @conn.send@ does not. Since the server won't acknowledge the @exit@ command (instead, it just closes the connection), using @conn.execute@ would lead to an error.
+You can see one important difference: we used @conn.execute@ to run @uname -a@, but we used @conn.send@ to execute the @exit@ command. The reason is that _@conn.execute@ waits until the server has acknowledged that the command has completed_, while @conn.send@ does not. Since the server won't acknowledge the @exit@ command (instead, it just closes the connection), using @conn.execute@ would lead to an error.
 
 h2. Making it easier
 
@@ -62,7 +62,7 @@ As you can see, we made two major changes:
 # It prompts the user for a username and a password.
 # It connects to the specified host, using the specified protocol.
 # It logs in using the given login details.
-# It calls out @do_something()@ function.
+# It calls our @do_something()@ function.
 # When @do_something()@ completes, it closes the connection.
 
 h2. Running a script on multiple hosts
