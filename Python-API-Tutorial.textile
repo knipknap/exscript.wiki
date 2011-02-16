@@ -81,24 +81,16 @@ quickstart(hosts, do_something, max_threads = 2)
 
 We only changed the last lines of the script:
 
-# We now pass in two hosts, @localhost@ and @anotherhost@. Note that @localhost@ uses SSH, and @anotherhost@ speaks Telnet.
+# We pass in two hosts, @localhost@ and @anotherhost@. Note that @localhost@ uses SSH, and @anotherhost@ speaks Telnet.
 # We added the @max_threads = 2@ argument. This tells Exscript to open two network connections in parallel.
 
 If you run this script, it will again ask for the login details, and run @do_something()@ for both hosts in parallel.
 
-Note that the login details are only asked once and used on both hosts - this may or may not be what you want. The following section explains some of the details of using different login accounts.
+Note that the login details are only asked once and used on both hosts - this may or may not be what you want. For instructions one using different login mechanisms please refer to the section on accounts later.
 
-h2. Reading login information
+h2. Loading hosts from a text file
 
-Depending on how you would like to provide the login information, there are a few options. The first is by hard coding it into the hostname:
-
-```python
-hosts = ['ssh://localhost', 'telnet://myuser:mypassword@anotherhost']
-quickstart(hosts, do_something, max_threads = 2)
-```
-
-In this case, @quickstart@ still prompts the user for his login details, but the entered information is only used on hosts that do not have a user/password combination included in the hostname.
-If you do not wish to hard code the login details into the script, you may also list the hosts in an external file and load them using @Exscript.util.file.get_hosts_from_file()@ as follows:
+If you do not wish to hard code the host names into the script, you may also list them in a text file and load it using @Exscript.util.file.get_hosts_from_file()@ as follows:
 
 ```python
 from Exscript.util.start import quickstart
@@ -111,7 +103,34 @@ hosts = get_hosts_from_file('myhosts.txt')
 quickstart(hosts, do_something, max_threads = 2)
 ```
 
-But you may not want to ask for any login details at all. By using @start@ instead of @quickstart@, you can pass in a pre-loaded list of accounts as seen in the following code:
+h2. Reading login information
+
+Depending on how you would like to provide the login information, there are a few options. The first is by hard coding it into the hostname:
+
+```python
+hosts = ['ssh://localhost', 'telnet://myuser:mypassword@anotherhost']
+quickstart(hosts, do_something, max_threads = 2)
+```
+
+In this case, @quickstart@ still prompts the user for his login details, but the entered information is only used on hosts that do not have a user/password combination included in the hostname.
+
+If you do not wish to hard code the login details into the hostname, you can also use the Exscript.Host object as shown in the following script:
+
+```python
+from Exscript import Host, Account
+...
+account1 = Account('myuser', 'mypassword')
+host1    = Host('ssh://localhost')
+host1.set_account(account1)
+
+account2 = Account('myuser2', 'mypassword2')
+host2    = Host('ssh://otherhost')
+host2.set_account(account2)
+
+quickstart([host1 , host2], do_something, max_threads = 2)
+```
+
+This script still has the problem that it prompts the user for login details, even though the details are already known. By using @start@ instead of @quickstart@, you can avoid the prompt, and optionally pass in a pre-loaded list of accounts as seen in the following code:
 
 ```python
 from Exscript.util.start import start
