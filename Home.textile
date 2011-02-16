@@ -12,6 +12,4 @@ Exscript supports *logging*, *reporting*, *templates*, *emulators*, *config file
 * [[Installation Guide]]
 * [[Template Examples]]
 * "Handbook, PDF":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf
-* [[A Short Overview For The Impatient]]
-* [[Command Line Tool Usage]]
 * [[Trouble Shooting]]
