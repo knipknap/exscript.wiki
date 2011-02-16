@@ -2,7 +2,7 @@ h1. Automating Telnet and SSH
 
 Exscript is a Python module and a template processor for automating network connections over protocols such as Telnet or SSH. There are two ways for using Exscript:
 
-# Using the [[Exscript command line tool|Exscript CLI Tutorial]] with the [[Exscript template language|]].
+# Using the [[Exscript command line tool|Exscript CLI Tutorial]] with the Exscript template language.
 # Using the [[Exscript Python module|Python API Tutorial]].
 
 Exscript supports *logging*, *reporting*, *templates*, *emulators*, *config file handling*, and many more tools for sysadmins. The Python module even comes with an integrated *Telnet server* and *SSH2 server*, so you can easily test your Telnet or SSH script against an emulated device! Here are some starting points for more info:
