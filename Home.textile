@@ -5,11 +5,14 @@ Exscript is a Python module and a template processor for automating network conn
 # Using the [[Exscript command line tool|Exscript CLI Tutorial]] with the Exscript template language.
 # Using the [[Exscript Python module|Python API Tutorial]].
 
-Exscript supports *logging*, *reporting*, *templates*, *emulators*, *config file handling*, and many more tools for sysadmins. The Python module even comes with an integrated *Telnet server* and *SSH2 server*, so you can easily test your Telnet or SSH script against an emulated device! Here are some starting points for more info:
+Exscript supports *logging*, *reporting*, *templates*, *emulators*, *config file handling*, and many more tools for sysadmins. The Python module even comes with an integrated *Telnet server* and *SSH2 server*, so you can easily test your Telnet or SSH script against an emulated device!
 
-* "Example code":http://github.com/knipknap/exscript/tree/master/demos/
+h2. Further Information
+
+Here are some starting points for more info:
+
+* "Python code examples":http://github.com/knipknap/exscript/tree/master/demos/
 * "API Documentation":http://knipknap.github.com/exscript/api/
-* [[Installation Guide]]
 * [[Template Examples]]
-* "Handbook, PDF":http://cloud.github.com/downloads/knipknap/exscript/exscript.en.pdf
+* [[Installation Guide]]
 * [[Trouble Shooting]]
