@@ -72,7 +72,7 @@ In practice, you may want to run this script on multiple hosts, and optimally at
 ```python
 from Exscript.util.start import quickstart
 
-def do_something(conn):
+def do_something(job, host, conn):
     conn.execute('uname -a')
 
 hosts = ['ssh://localhost', 'telnet://anotherhost']
@@ -96,7 +96,7 @@ If you do not wish to hard code the host names into the script, you may also lis
 from Exscript.util.start import quickstart
 from Exscript.util.file  import get_hosts_from_file
 
-def do_something(conn):
+def do_something(job, host, conn):
     conn.execute('uname -a')
 
 hosts = get_hosts_from_file('myhosts.txt')
