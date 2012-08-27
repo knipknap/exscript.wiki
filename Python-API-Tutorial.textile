@@ -136,7 +136,7 @@ This script still has the problem that it prompts the user for login details, ev
 from Exscript.util.start import start
 from Exscript.util.file  import get_hosts_from_file
 
-def do_something(conn):
+def do_something(job, host, conn):
     conn.execute('uname -a')
 
 accounts = []  # No account needed.
@@ -183,7 +183,7 @@ So far we only fired and forgot a command on a device, there was no true interac
 from Exscript.util.start import quickstart
 from Exscript.util.match import first_match
 
-def do_something(conn):
+def do_something(job, host, conn):
     conn.execute('uname -a')
     print "The response was", repr(conn.response)
     os, hostname = first_match(conn, r'^(\S+)\s+(\S+)')
@@ -207,7 +207,7 @@ Similarly, the following use of @any_match@ can never fail:
 from Exscript.util.start import quickstart
 from Exscript.util.match import first_match
 
-def do_something(conn):
+def do_something(job, host, conn):
     conn.execute('ls -l')
     for permissions, filename in any_match(conn, r'^(\S+).*\s+(\S+)$'):
         print "The filename is:", filename
