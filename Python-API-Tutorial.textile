@@ -205,7 +205,7 @@ Similarly, the following use of @any_match@ can never fail:
 
 ```python
 from Exscript.util.start import quickstart
-from Exscript.util.match import first_match
+from Exscript.util.match import any_match
 
 def do_something(job, host, conn):
     conn.execute('ls -l')
