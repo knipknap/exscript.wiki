@@ -70,13 +70,13 @@ h2. Running a script on multiple hosts
 In practice, you may want to run this script on multiple hosts, and optimally at the same time, in parallel. Using the @quickstart@ function, this is now really easy:
 
 ```python
-from Exscript.util.start import quickstart
+from Exscript.util.start import start
 
 def do_something(job, host, conn):
     conn.execute('uname -a')
 
 hosts = ['ssh://localhost', 'telnet://anotherhost']
-quickstart(hosts, do_something, max_threads = 2)
+start(hosts, do_something, max_threads = 2)
 ```
 
 We only changed the last lines of the script:
