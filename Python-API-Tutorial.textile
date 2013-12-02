@@ -93,14 +93,14 @@ h2. Loading hosts from a text file
 If you do not wish to hard code the host names into the script, you may also list them in a text file and load it using @Exscript.util.file.get_hosts_from_file()@ as follows:
 
 ```python
-from Exscript.util.start import quickstart
+from Exscript.util.start import start
 from Exscript.util.file  import get_hosts_from_file
 
 def do_something(job, host, conn):
     conn.execute('uname -a')
 
 hosts = get_hosts_from_file('myhosts.txt')
-quickstart(hosts, do_something, max_threads = 2)
+start(hosts, do_something, max_threads = 2)
 ```
 
 h2. Reading login information
