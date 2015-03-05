@@ -166,10 +166,11 @@ bq. Note that @accounts.cfg@ is a config file with a defined syntax as seen in t
 
 h2. Logging
 
-Exscript has built-in support for logging. In a simple case, just pass the @logdir@ parameter to @start()@ or @quickstart()@ and you are done:
+Exscript has built-in support for logging. In a simple case, just pass the @stdout@ and @stderr@ parameters for log and errors to @start()@ or @quickstart()@ and you are done:
 
 ```python
-start(accounts, hosts, do_something, logdir = '/tmp/mylogs/')
+log=open('log.txt','w+')
+start(accounts, hosts, do_something, stdout=log)
 ```
 
 Exscript creates one logfile per device. In the case that an error happened on the remote device, it creates an additional file that contains the error (including Python's traceback).
