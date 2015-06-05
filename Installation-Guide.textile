@@ -23,8 +23,8 @@ bc. sudo pip install exscript
 h2. Installing directly from github using git
 
 bc. git clone git://github.com/knipknap/exscript
- cd exscript
- sudo make install
+cd exscript
+sudo make install
 
 
 h2. Checking installation (optional)
